@@ -1,0 +1,125 @@
+.layout{
+    display:flex;
+}
+
+.sidebar{
+    width:250px;
+    padding:20px;
+    background:white;
+
+}
+
+.sidebar img{
+    width:100%;
+}
+
+.menu div{
+    margin:15px 0;
+}
+
+
+.icons i{
+    margin-right:10px;
+}
+
+.main{
+    flex:1;
+    padding:20px;
+    background:lightgray;
+}
+
+.filters{
+    margin:20px 0;
+}
+
+.filters button{
+    padding:8px 15px;
+    margin-right:10px;
+}
+
+
+
+.active{
+    background:black;
+    color:white;
+}
+
+
+.child{
+    display: inline-block;
+    width:30%;
+    background:white;
+    padding:10px;
+}
+
+.child img{
+    width:100%;
+}
+
+.pagination{
+    text-align:center;
+    margin:30px 0;
+}
+
+.pagination a{
+    padding:10px;
+    background:white;
+    margin:5px;
+}
+
+.about-img{
+    display:flex;
+    gap:20px;
+}
+
+.about-img img{
+    width:48%;
+}
+
+.bar{
+    background:#ddd;
+    height:10px;
+}
+
+.fill{
+    background:black;
+    height:10px;
+}
+
+
+.price-cards{
+    display:flex;
+    gap:20px;
+}
+
+.price{
+    width:30%;
+    background:white;
+    padding:20px;
+    text-align:center;
+}
+
+.highlight{
+    border:2px solid black;
+}
+
+.contact input,
+.contact textarea{
+    display:block;
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+}
+
+.footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
